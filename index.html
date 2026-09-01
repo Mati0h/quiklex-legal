@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiklex — Gizlilik, Hesap Silme, Koşullar</title>
+<style>
+  :root {
+    --bg: #0b1220;
+    --panel: #121a2b;
+    --text: #e7edf7;
+    --muted: #9aa7bd;
+    --accent: #35d7f3;
+    --border: #223049;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    padding: 48px 24px 32px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+  nav a:hover { color: var(--accent); }
+  .brand { color: var(--text); font-weight: 700; font-size: 18px; }
+  .brand span { color: var(--accent); }
+  h1 { font-size: 28px; margin: 0 0 12px; }
+  .kicker { color: var(--accent); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; }
+  .effective { color: var(--muted); font-size: 13px; margin-top: 16px; }
+  main { max-width: 900px; margin: 0 auto; padding: 0 24px 64px; }
+  section { padding: 32px 0; border-top: 1px solid var(--border); }
+  section h2 { font-size: 20px; margin: 0 0 20px; }
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 700px) { .columns { grid-template-columns: 1fr; } }
+  article { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 8px; margin-bottom: 12px; }
+  article h3 { font-size: 15px; margin: 16px 0 6px; }
+  article h3:first-of-type { margin-top: 0; }
+  article ul { margin: 0; padding-left: 18px; }
+  article li { margin-bottom: 6px; }
+  article p { margin: 0; color: var(--muted); font-size: 14px; }
+  .steps { display: grid; gap: 12px; margin-bottom: 20px; }
+  .step { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; display: flex; gap: 16px; align-items: baseline; }
+  .step b { color: var(--accent); font-size: 18px; }
+  .step h4 { margin: 0 0 4px; font-size: 15px; }
+  .step p { margin: 0; color: var(--muted); font-size: 14px; }
+  .notice { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .notice p { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
+  .button { background: var(--accent); color: #04121a; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 8px; font-size: 14px; white-space: nowrap; }
+  .translation { color: var(--muted); font-size: 13px; margin-top: 16px; }
+  footer { text-align: center; padding: 32px 24px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); }
+  a.mail { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <span class="brand">Q<span>ϟ</span> QUIKLEX</span>
+    <a href="#privacy">Gizlilik / Privacy</a>
+    <a href="#deletion">Hesap silme / Deletion</a>
+    <a href="#terms">Koşullar / Terms</a>
+    <a href="#support">Destek / Support</a>
+  </nav>
+  <p class="kicker">MEOVERSE STUDIOS · LEGAL &amp; SUPPORT</p>
+  <h1>Öğrenirken verilerin de güvende kalsın.</h1>
+  <p>Quiklex gizlilik yaklaşımı, hesap silme adımları, kullanım koşulları ve destek bilgileri — Türkçe ve İngilizce olarak tek yerde.</p>
+  <p style="color:var(--muted)">Quiklex privacy, account deletion, terms, and support information, presented clearly in Turkish and English.</p>
+  <p class="effective">Yürürlük tarihi / Effective date: 25 July 2026</p>
+</header>
+
+<main>
+  <section id="privacy">
+    <h2>01 · Gizlilik Politikası — Hangi veriyi, neden kullanıyoruz?</h2>
+    <div class="columns">
+      <article>
+        <span class="tag">TR</span>
+        <h3>Topladığımız bilgiler</h3>
+        <ul>
+          <li>Anonim hesap kimliği; hesabını güvenceye alırsan e-posta adresi.</li>
+          <li>Kelime ilerlemesi, tekrar planı, deck, lig puanı, maç ve başarım kayıtları.</li>
+          <li>Güvenlik ve hata önleme için sınırlı bağlantı ve sunucu günlükleri.</li>
+          <li>Dil, bildirim, ses ve titreşim tercihleri; bazıları yalnızca cihazda kalır.</li>
+        </ul>
+        <h3>Neden kullanıyoruz?</h3>
+        <p>Uygulamayı çalıştırmak, ilerlemeyi eşitlemek, gerçek zamanlı eşleşme sağlamak, kötüye kullanımı önlemek ve destek sunmak için.</p>
+        <h3>Paylaşım ve satış</h3>
+        <p>Verilerini satmayız. Supabase, Render, Expo/EAS ve Google Play yalnızca hizmetlerini sunmak için gereken ölçüde veri işleyebilir.</p>
+        <h3>Saklama ve güvenlik</h3>
+        <p>Veriyi hizmet ve yasal gereklilikler için gerekli olduğu sürece saklarız. Şifreli aktarım, erişim kuralları ve kullanıcı bazlı veri ayrımı uygularız.</p>
+      </article>
+      <article>
+        <span class="tag">EN</span>
+        <h3>Information we collect</h3>
+        <ul>
+          <li>An anonymous account identifier and, if secured, your email address.</li>
+          <li>Vocabulary progress, review schedule, decks, rating, matches, and achievements.</li>
+          <li>Limited connection and server logs for reliability, abuse prevention, and security.</li>
+          <li>Language, notification, sound, and haptic preferences; some remain only on-device.</li>
+        </ul>
+        <h3>Why we use it</h3>
+        <p>To operate Quiklex, synchronize progress, provide real-time matchmaking, prevent abuse, and support your account.</p>
+        <h3>Sharing and sale</h3>
+        <p>We do not sell personal data. Supabase, Render, Expo/EAS, and Google Play may process information only as needed to provide their services.</p>
+        <h3>Retention and security</h3>
+        <p>We keep data only as long as necessary for the service and legal obligations. We use encrypted transport, access controls, and user-level separation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="deletion">
+    <h2>02 · Kontrol sende — Hesabını ve verilerini silme</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><div><h4>Quiklex'i aç</h4><p>Ayarlar ekranına gir.</p></div></div>
+      <div class="step"><b>2</b><div><h4>Hesap bölümünü bul</h4><p>"Hesabımı sil" seçeneğine dokun.</p></div></div>
+      <div class="step"><b>3</b><div><h4>İşlemi onayla</h4><p>Hesap ve bulut ilerlemesi kalıcı olarak silinir.</p></div></div>
+    </div>
+    <div class="notice">
+      <div>
+        <h3 style="margin:0">Uygulamaya erişemiyor musun?</h3>
+        <p>Hesap e-posta adresinden bize yaz. Kimlik doğrulamasından sonra talebi işleme alırız. Yasal veya güvenlik amacıyla tutulması zorunlu sınırlı kayıtlar saklama süresi sonunda silinir.</p>
+      </div>
+      <a class="button" href="mailto:meoversestudiostudios@gmail.com?subject=Quiklex%20Account%20Deletion">Silme talebi gönder</a>
+    </div>
+    <p class="translation"><strong>Account deletion:</strong> Open Quiklex → Settings → Account → Delete account, then confirm. If you cannot access the app, email us from the address linked to your account. Cloud learning data is deleted except limited records required for legal, fraud-prevention, or security purposes.</p>
+  </section>
+
+  <section id="terms">
+    <h2>03 · Kullanım Koşulları / Terms — Adil, güvenli ve eğlenceli kullanım</h2>
+    <div class="columns">
+      <article><h3>Hizmet</h3><p>Quiklex eğitim ve kelime düellosu sunar; resmî sınav kurumu veya profesyonel danışmanlık hizmeti değildir.</p></article>
+      <article><h3>Adil oyun</h3><p>Hile, otomasyon, tehdit, ayrımcılık, kötüye kullanım ve sistemi bozmayı amaçlayan davranışlar yasaktır.</p></article>
+      <article><h3>Hesap sorumluluğu</h3><p>Hesabını güvenli tutmak ve uygulamayı yürürlükteki kurallara uygun kullanmak senin sorumluluğundadır.</p></article>
+      <article><h3>Değişiklikler</h3><p>Ürünü ve metinleri geliştirebiliriz. Önemli değişikliklerde yürürlük tarihini güncelleriz.</p></article>
+    </div>
+    <p class="translation"><strong>English summary:</strong> Quiklex is an educational vocabulary and word-duel service, not an official exam body or professional advisory service. Cheating, automation, harassment, abuse, and disruption are prohibited. Users must protect their accounts and use the service lawfully.</p>
+  </section>
+
+  <section id="support">
+    <h2>Bir sorun mu var? Buradayız.</h2>
+    <p style="color:var(--muted)">Gizlilik, hesap silme, teknik destek ve genel sorular için bize yaz.</p>
+    <p><a class="mail" href="mailto:meoversestudiostudios@gmail.com">meoversestudiostudios@gmail.com</a></p>
+    <p style="color:var(--muted)">Contact us for privacy requests, account deletion, technical support, or general questions.</p>
+  </section>
+</main>
+
+<footer>© 2026 Meoverse Studios · Quiklex · Learn. Duel. Progress.</footer>
+</body>
+</html>
